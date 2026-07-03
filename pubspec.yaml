@@ -1,0 +1,53 @@
+name: mysafe
+description: Personal safety app
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+  # Location
+  geolocator: ^11.0.0
+
+  # SMS
+
+  # Contacts
+  flutter_contacts: ^1.1.7+1
+
+  # Audio (fake call)
+  just_audio: ^0.9.36
+
+  # URL launcher (WhatsApp)
+  url_launcher: ^6.2.4
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # Image picker (profile pic)
+  image_picker: ^1.0.7
+
+  # Shared prefs (simple settings)
+  shared_preferences: ^2.2.2
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.3.9
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/police_call.mp3
+    - assets/images/logo.png
