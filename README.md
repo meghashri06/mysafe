@@ -1,18 +1,29 @@
-# 🛡️ MySafe (Flutter app)
-**One tap to share your location with people you trust.**
+# 🛡️ MySafe (Flutter version)
+
+A safety app built with Flutter. **Tap SOS, and send your location to your emergency contacts by SMS or WhatsApp.**
+
+## How SOS works
+1. Save your emergency contacts.
+2. Tap **SOS**.
+3. The app gets your location and writes an emergency message with a Google Maps link.
+4. Each contact is listed with **Send SMS** and **Send WhatsApp** buttons. Tap to open the message, then send it.
 
 ## Features
-- SOS button that gets your location and prepares an SMS or WhatsApp message with a map link
-- Emergency contacts stored on the phone (SQLite)
-- Fake police call screen, a simulation to help you leave an unsafe situation
+- One-tap SOS with location
+- Add and delete emergency contacts
+- Profile with address and medical information
+- Fake police call with audio, to help leave an unsafe situation
+- Contacts and profile stored on the phone (SQLite)
 
 ## Built with
-Flutter · Dart · Riverpod · sqflite · Geolocator
+Flutter, Dart, Riverpod, sqflite, geolocator, url_launcher, just_audio
 
-## Note on running
-This repository holds the main source (`main.dart`) and `pubspec.yaml`. To run it, create a Flutter project, place `main.dart` in `lib/`, and add `assets/images/logo.png` and `assets/audio/police_call.mp3`.
-
-> In a real emergency in India, call **112**.
+## Run it
+This repository holds the main source file and `pubspec.yaml`.
+1. `flutter create mysafe`
+2. Copy `pubspec.yaml` into the project and `main.dart` into `lib/`
+3. Add `assets/audio/police_call.mp3` and `assets/images/logo.png`
+4. `flutter pub get && flutter run`
 
 ---
 Built by [Meghashri Chandrasekaran](https://github.com/meghashri06)
