@@ -8,6 +8,12 @@
 
 A safety app built with Flutter. **Tap SOS, and send your location to your emergency contacts by SMS or WhatsApp.**
 
+## 📸 App preview
+
+**Home, SOS alert and fake call**
+
+![Home, SOS alert and fake call](readme-assets/mysafe-preview.jpg)
+
 ## 🆘 How SOS works
 ```mermaid
 flowchart LR
